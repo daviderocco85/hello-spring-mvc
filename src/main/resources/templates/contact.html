@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Contatti</title>
+</head>
+
+<body>
+    <h1>Contatti</h1>
+    <h2>Titolare dell'azienda:</h2>
+    <h2 th:text="${name + ' ' + surname}"></h2>
+    <h3>Indirizzo mail:</h3>
+    <h3 th:text="${email}"></h3>
+
+</body>
+
+</html>
