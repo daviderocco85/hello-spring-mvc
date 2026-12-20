@@ -13,4 +13,9 @@ public class PageController {
         return "index";
     }
 
+    @GetMapping("/about")
+    public String about() {
+        return "about";
+    }
+
 }
